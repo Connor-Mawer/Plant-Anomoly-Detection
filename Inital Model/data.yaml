@@ -1,0 +1,7 @@
+path: coco_converted
+train: images/train
+val: images/valid
+test: images/test
+
+nc: 5
+names: ['Weeds', 'Aglae', 'Foreign Object', 'Nutrient Deficiency', 'Weed']
