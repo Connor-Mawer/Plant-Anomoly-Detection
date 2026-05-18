@@ -1,0 +1,7 @@
+path: coco_segments_improved
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names: ['Aglae', 'Foreign Object', 'Nutrient Deficiency', 'Weed']
