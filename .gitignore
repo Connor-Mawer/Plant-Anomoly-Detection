@@ -10,6 +10,13 @@ Initial Model/yolo11n.pt
 Initial Model/yolo11s.pt
 Initial Model/yolov8n.pt
 Initial Model/yolov8s.pt
+Initial Model/runs/
+.venv/
+Initial Model/.venv/
+*.cache
+.DS_Store
+
+
 
 
 
